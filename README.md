@@ -19,3 +19,5 @@ Sending a message calls `storeMessage` and waits for the transaction. The app re
 ## Structure
 
 `src/` contains the React interface; `public/` contains static assets. The package files define the front-end dependencies and scripts. A deployed contract is required.
+
+`contracts/AuthMessageContract.sol` contains the Solidity contract implementing `storeMessage` and `getMessages`.
